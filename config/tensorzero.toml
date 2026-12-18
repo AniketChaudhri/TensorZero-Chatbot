@@ -6,9 +6,9 @@ optimize = "max"
 [functions.support_chat]
 type = "chat"
 
-[functions.support_chat.variants.gpt_variant]
+[functions.support_chat.variants.gemini_variant]
 type = "chat_completion"
-model = "openai::gpt-4o-mini"
+model = "google_ai_studio_gemini::gemini-3.6-flash"
 system_template = "support_system.minijinja"
 weight = 0.5
 

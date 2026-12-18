@@ -3,7 +3,7 @@ import gradio as gr
 from support_bot.chat import Reply, send_feedback, send_message
 from support_bot.settings import ROUTING_CHOICES
 
-MODEL_LABELS = {"gpt_variant": "GPT-4o-mini", "groq_variant": "Groq Llama-3.3-70B"}
+MODEL_LABELS = {"gemini_variant": "Gemini 3.6 Flash", "groq_variant": "Groq Llama-3.3-70B"}
 EMPTY_INFO = "Start a new conversation."
 
 

@@ -10,6 +10,6 @@ FEEDBACK_METRIC = "user_satisfied"
 
 ROUTING_CHOICES = {
     "Auto A/B (50/50)": None,
-    "Force GPT-4o-mini": "gpt_variant",
+    "Force Gemini Flash": "gemini_variant",
     "Force Groq Llama": "groq_variant",
 }

@@ -1,0 +1,19 @@
+[metrics.user_satisfied]
+type = "boolean"
+level = "inference"
+optimize = "max"
+
+[functions.support_chat]
+type = "chat"
+
+[functions.support_chat.variants.gpt_variant]
+type = "chat_completion"
+model = "openai::gpt-4o-mini"
+system_template = "support_system.minijinja"
+weight = 0.5
+
+[functions.support_chat.variants.groq_variant]
+type = "chat_completion"
+model = "groq::llama-3.3-70b-versatile"
+system_template = "support_system.minijinja"
+weight = 0.5

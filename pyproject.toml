@@ -1,0 +1,18 @@
+[project]
+name = "support-bot"
+version = "0.1.0"
+description = "Support chatbot backed by a TensorZero gateway"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "gradio",
+    "python-dotenv",
+    "tensorzero",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+link-mode = "copy"
